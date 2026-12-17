@@ -75,7 +75,7 @@ def test_services(host):
         "cisagov/guacscanner:1.3.0",
         "guacamole/guacd:1.6.0",
         "guacamole/guacamole:1.6.0",
-        "postgres:18",
+        "postgres:19",
     ],
 )
 def test_docker_images_pulled(host, image):
